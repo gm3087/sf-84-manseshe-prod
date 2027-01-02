@@ -1,9 +1,11 @@
 {
   "iosGithubDomains": [
     "https://d2mxxvd4l9elwk.cloudfront.net/?appId=84",
-    "https://d1k83zpd4bp8p3.cloudfront.net/?appId=84"
+    "https://d1k83zpd4bp8p3.cloudfront.net/?appId=84",
+    "https://d8mznr81re2ge.cloudfront.net/?appId=84"
   ],
   "androidGithubDomains": [
-    "https://d5doy5220dagh.cloudfront.net/?appId=84"
+    "https://d5doy5220dagh.cloudfront.net/?appId=84",
+    "https://dkbso3wtg8upg.cloudfront.net/?appId=84"
   ]
 }
